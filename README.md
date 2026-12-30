@@ -7,7 +7,7 @@
 [![Made for OpenCode](https://img.shields.io/badge/made%20for-OpenCode-000000?style=flat-square)](https://opencode.ai)
 [![Type: Delegation Control Layer](https://img.shields.io/badge/type-control%20layer-6f42c1?style=flat-square)](#)
 [![Runtime format: JSON](https://img.shields.io/badge/contract-JSON%20only-success?style=flat-square)](#)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-blue)](LICENSE)
 
 > A delegation decision framework and a runtime enforcement layer for coding agents.
 > Not "more agents = more advanced." This is about **who is allowed to do what, enforced by the runtime.**
@@ -228,4 +228,7 @@ it cannot be closed inside the same process with the same filesystem permissions
 
 ## License
 
-MIT
+
+The delegation framework, runtime guard and documentation for which the project holds licensing rights is licensed under the **MIT + No Capture License (MITNC-1.1)**, identified as `LicenseRef-MITNC-1.1`. It provides MIT-style permissions subject to conduct-based exclusions. See [LICENSE](LICENSE) for the full terms and the [official v1.1 text](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE).
+
+Third-party code and assets retain their respective licenses and notices. Earlier MIT releases retain their original terms. See [LICENSES/MIT.txt](LICENSES/MIT.txt).

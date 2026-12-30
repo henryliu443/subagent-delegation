@@ -7,7 +7,7 @@
 [![Made for OpenCode](https://img.shields.io/badge/made%20for-OpenCode-000000?style=flat-square)](https://opencode.ai)
 [![类型：Delegation 控制层](https://img.shields.io/badge/type-control%20layer-6f42c1?style=flat-square)](#)
 [![运行时格式：JSON](https://img.shields.io/badge/contract-JSON%20only-success?style=flat-square)](#)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-blue)](LICENSE)
 
 > 一个面向 coding agent 的 delegation 决策框架与运行时强制层。
 > 不是“更多 Agent = 更先进”。这是关于**谁被允许做什么，由运行时来强制**。
@@ -216,4 +216,7 @@ node test/guard-plugin.test.mjs   # plugin 强制（before + after）
 
 ## 许可证
 
-MIT
+
+本项目的委派框架、运行时守卫与文档中有权授权的原创部分采用 **MIT + No Capture License（MITNC-1.1）**，识别符为 `LicenseRef-MITNC-1.1`。该许可证提供 MIT 式授权，并对符合特定行为条件的排除方作出限制。完整权利和义务以 [LICENSE](LICENSE) 原文为准。版本来自 [MITNC-1.1 官方归档](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。
+
+第三方代码和素材继续遵循其原有许可证与权利声明。此前按 MIT 发布的版本仍适用当时的许可，原文见 [LICENSES/MIT.txt](LICENSES/MIT.txt)。
